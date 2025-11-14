@@ -5,19 +5,19 @@ import java.util.Scanner;
 public class mesut {
     public static void main(String[] args) {
 
-        Scanner input = new Scanner(System.in); // Creates a Scanner to read input
+        Scanner input = new Scanner(System.in); // kuonetsa dongosolo la kaonkhetseredwe ka manambala
 
         System.out.print("kulowetsa nambala yoyamba: ");
-        double num1 = input.nextDouble(); // Reads first number
+        double num1 = input.nextDouble(); // kuwerengetsa nambala yoyamba
 
-        System.out.print("Enter second number: ");
-        double num2 = input.nextDouble(); // Reads second number
+        System.out.print("kulowetsa nambala yachiwiri: ");
+        double num2 = input.nextDouble(); // kuwerengetsa nambala yachiwiri
 
-        System.out.print("Enter third number: ");
-        double num3 = input.nextDouble(); // Reads third number
+        System.out.print("kulowetsa nambala yachitatu: ");
+        double num3 = input.nextDouble(); // kuwerengetsa nambala yachitatu
 
-        System.out.print("Enter fourth number: ");
-        double num4 = input.nextDouble(); // Reads fourth number
+        System.out.print("kulowetsa nambala yachinayi: ");
+        double num4 = input.nextDouble(); // kuwerengetsa nambala yachinayi
 
         double sum = num1 + num2 + num3 + num4; // Kuphatikiza manambala onse
         double average = sum / 4; // kupeza average
